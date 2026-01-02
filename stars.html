@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stars</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-eN+z5W0n6ecyj+XGJ0Iu7GqODRrszJbYlQ2+Zc70kiTL2I5KkuRzWixoymCrPzZ8J6q9w1Bq8n8eXgIMf2Vb5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/Styles/stars.css">
+<body>
+<header class="navbar">  
+  <div class="container flex">  
+    <a href="#" class="logo">
+       <img src="/Images/Logo.png" alt="Logo" class="logo-img">
+  <span>Astronexus</span>
+    </a>  
+     <button class="hamburger" id="hamburger">☰</button>
+        
+        <nav id="navMenu">
+            <span class="close-menu" id="closeMenu" style="display: none;">✕</span> 
+      <ul class="nav-links">  
+        <li><a href="./index.html" class="nav-link">Home</a></li>  
+        <li><a href="./planets.html" class="nav-link">Planets</a></li>  
+        <li class="dropdown">  
+          <a href="./stars.html" class="nav-link dropdown-toggle active">Stars ♦</a>  
+          <ul class="dropdown-menu">  
+            <li><a href="./constellation.html" class="nav-link">Constellations</a></li>  
+            <li><a href="./comets.html" class="nav-link">Comets</a></li>  
+          </ul>  
+        </li>  
+        <li class="dropdown">  
+          <a href="./universe.html" class="nav-link dropdown-toggle">Universe ♦</a>  
+          <ul class="dropdown-menu">    
+            <li><a href="./bigbang theory.html" class="nav-link">Big Bang Theory</a></li>  
+            <li><a href="./evolution of earth.html" class="nav-link">Evolution of Earth</a></li>  
+            <li><a href="./astro.D.html" class="nav-link">Astronomy Developments</a></li>  
+          </ul>  
+        </li>  
+        <li><a href="./about.html" class="nav-link">About</a></li>  
+        <li><a href="./observations.html" class="nav-link">Observations</a></li>  
+        <li><a href="./contact.html" class="nav-link">Contact</a></li>  
+      </ul>  
+    </nav>  
+  </div>  
+  <div class="navbar-lights"></div>
+  </header>
+
+
+  
+ <!-- Star Background -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+    
+    <!-- Shooting Stars -->
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+
+
+
+ <!-- MAIN CONTENT -->
+    <main class="stars-content">
+        <h1 class="page-title">Explore the Stars</h1>
+        <p class="page-intro">
+            Stars are massive, luminous spheres of plasma held together by gravity. They are the building blocks of galaxies and the source of light that illuminates the universe. Discover the fascinating world of stellar objects.
+        </p>
+
+        <!-- MAIN STARS GRID -->
+        <div class="stars-grid">
+            <div class="star-card">
+                <div class="star-icon" style="color: #d1cfc2;"></div>
+                <h2>What is a Star?</h2>
+                <p>Stars are celestial bodies composed primarily of hydrogen and helium. They generate energy through nuclear fusion in their cores, converting hydrogen into helium and releasing tremendous amounts of light and heat.</p>
+            </div>
+
+            <div class="star-card">
+                <div class="star-icon" style="color: #FF6B35;"></div>
+                <h2>Star Formation</h2>
+                <p>Stars are born in nebulae, vast clouds of gas and dust. When regions of the nebula collapse under gravity, they heat up and eventually ignite nuclear fusion, giving birth to a new star.</p>
+            </div>
+
+            <div class="star-card">
+                <div class="star-icon" style="color: #4ECDC4;"></div>
+                <h2>Life Cycle</h2>
+                <p>Stars go through distinct life stages: from birth in a nebula, to the main sequence where they spend most of their life, and finally death as a white dwarf, neutron star, or black hole depending on their mass.</p>
+            </div>
+
+            <div class="star-card">
+                <div class="star-icon" style="color: #FFE66D;"></div>
+                <h2>Our Sun</h2>
+                <p>The Sun is our closest star, a medium-sized yellow dwarf located at the center of our solar system. It provides the energy necessary for life on Earth and is about 4.6 billion years old.</p>
+            </div>
+
+            <div class="star-card">
+                <div class="star-icon" style="color: #A8DADC;"></div>
+                <h2>Star Colors</h2>
+                <p>Stars come in different colors based on their temperature. Blue stars are the hottest, followed by white, yellow, orange, and red stars being the coolest. Color reveals a star's age and composition.</p>
+            </div>
+
+            <div class="star-card">
+                <div class="star-icon" style="color: #F4A261;"></div>
+                <h2>Binary Systems</h2>
+                <p>Many stars exist in binary or multiple star systems, where two or more stars orbit a common center of mass. These systems provide valuable insights into stellar evolution and dynamics.</p>
+            </div>
+        </div>
+
+        <!-- STAR TYPES SECTION -->
+        <section class="star-types">
+            <h2 class="section-title">Types of Stars</h2>
+            <div class="types-container">
+                <div class="type-card">
+                    <h3 style="color: #6B9BD1;">Blue Giants</h3>
+                    <p>Extremely hot and luminous stars with surface temperatures exceeding 30,000 K. They burn fuel rapidly and have short lifespans.</p>
+                </div>
+
+                <div class="type-card">
+                    <h3 style="color: #FFD700;">Yellow Dwarfs</h3>
+                    <p>Medium-sized stars like our Sun. Stable and long-lived, with surface temperatures around 5,500-6,000 K.</p>
+                </div>
+
+                <div class="type-card">
+                    <h3 style="color: #FF6347;">Red Giants</h3>
+                    <p>Aging stars that have exhausted hydrogen in their cores and expanded dramatically. Cooler but extremely luminous.</p>
+                </div>
+
+                <div class="type-card">
+                    <h3 style="color: #E0E0E0;">White Dwarfs</h3>
+                    <p>Dense remnants of dead stars, about Earth-sized but with mass comparable to the Sun. They slowly cool over billions of years.</p>
+                </div>
+
+                <div class="type-card">
+                    <h3 style="color: #8B4513;">Red Dwarfs</h3>
+                    <p>Small, cool stars that are the most common in the universe. They burn fuel slowly and can live for trillions of years.</p>
+                </div>
+
+                <div class="type-card">
+                    <h3 style="color: #9370DB;">Neutron Stars</h3>
+                    <p>Incredibly dense stellar remnants formed in supernova explosions. A teaspoon of neutron star material weighs billions of tons.</p>
+                </div>
+
+                 <div class="type-card">
+                    <h3 style="color: #FF4500;">Supergiants</h3>
+                    <p>Massive stars with enormous radii, up to 1,000 times larger than the Sun. They are among the brightest stars in the universe and have very short lifespans.</p>
+                </div>
+
+                <div class="type-card">
+                    <h3 style="color: #1E90FF;">Variable Stars</h3>
+                    <p>Stars whose brightness changes over time due to internal processes or external factors. They help astronomers measure cosmic distances.</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script>
+// ========== NAVBAR SCRIPT ==========
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.getElementById('navMenu');
+const closeMenu = document.getElementById('closeMenu');
+const dropdowns = document.querySelectorAll('.dropdown');
+
+hamburger.addEventListener('click', () => {
+  navMenu.classList.add('active');
+});
+
+closeMenu.addEventListener('click', () => {
+  navMenu.classList.remove('active');
+});
+
+document.addEventListener('click', (e) => {
+  if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+    navMenu.classList.remove('active');
+  }
+});
+
+if (window.innerWidth <= 768) {
+  dropdowns.forEach(dropdown => {
+    const toggle = dropdown.querySelector('.dropdown-toggle');
+    toggle.addEventListener('click', (e) => {
+      e.preventDefault();
+      dropdown.classList.toggle('active');
+    });
+  });
+}
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    navMenu.classList.remove('active');
+  }
+});
+</script>
+    
+<!-- footer section -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Column 1: About -->
+        <div class="footer-column">
+            <h3>About Astronomy</h3>
+            <p>Explore the wonders of our solar system, planets, stars, and universe. Learn astronomy with interactive and beautiful visuals.</p>
+        </div>
+
+```
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+           <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Observations</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        
+
+         <!-- Column 2: Contact Us -->
+        <div class="footer-column contact-info">
+            <h3>Contact Info</h3>
+            <ul class="contact-list">
+               <li><i class="fa-solid fa-envelope"></i>
+                  <a href="mailto:support@astrospace.com">support@astronexus.com</a>
+               </li>
+               <li><i class="fa-solid fa-phone"></i>
+                  <a href="tel:+923214567890">+92 321 4567890</a>
+               </li>
+               <li><i class="fa-solid fa-map-marker-alt"></i>25 Stellar Nexus Avenue, Astroview City, SN 55029</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<footer>
+<div class="bottom-footer">
+    &copy; 2025 Astronomy. All Rights Reserved.
+     <span>Developed By Astronexus</span>
+</div>
+</footer>

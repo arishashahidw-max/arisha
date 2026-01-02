@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constellations</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-eN+z5W0n6ecyj+XGJ0Iu7GqODRrszJbYlQ2+Zc70kiTL2I5KkuRzWixoymCrPzZ8J6q9w1Bq8n8eXgIMf2Vb5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/constellation.css">
+</head>
+<html>
+<body>
+    <!-- Background Stars -->
+    <div class="stars"></div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">  
+        <div class="container flex">  
+            <a href="index.html" class="logo">
+                <img src="/Images/Logo.png" alt="Logo" class="logo-img">
+                <span>Astronexus</span>
+            </a>  
+          <button class="hamburger" id="hamburger">☰</button>
+        
+        <nav id="navMenu">
+            <span class="close-menu" id="closeMenu" style="display: none;">✕</span>  
+                <ul class="nav-links">  
+                    <li><a href="./index.html" class="nav-link">Home</a></li>  
+                    <li><a href="./planets.html" class="nav-link">Planets</a></li>  
+                    <li class="dropdown">  
+                        <a href="./stars.html" class="nav-link dropdown-toggle">Stars ♦</a>  
+                        <ul class="dropdown-menu">  
+                            <li><a href="./constellation.html" class="nav-link active">Constellations</a></li>  
+                            <li><a href="./comets.html" class="nav-link">Comets</a></li>   
+                        </ul>  
+                    </li>  
+                    <li class="dropdown">  
+                        <a href="./universe.html" class="nav-link dropdown-toggle">Universe ♦</a>
+                        <ul class="dropdown-menu">  
+                            <li><a href="./bigbang theory.html" class="nav-link">Big Bang Theory</a></li>  
+                            <li><a href="./evolution of earth.html" class="nav-link">Evolution of Earth</a></li>    
+                            <li><a href="./astro.D.html" class="nav-link">Astronomy Developments</a></li>  
+                        </ul>  
+                    </li>  
+                    <li><a href="./about.html" class="nav-link">About</a></li>  
+                    <li><a href="./observations.html" class="nav-link">Observations</a></li>  
+                    <li><a href="./contact.html" class="nav-link">Contact</a></li>  
+                </ul>  
+            </nav>  
+        </div>  
+        <div class="navbar-lights"></div>  
+    </header>
+
+    <!-- PAGE HEADER -->
+    <header class="page-header">
+        <h1>Explore the Constellations</h1>
+        <p class="subtitle">Discover the stories written in the stars across the night sky</p>
+    </header>
+
+    <!-- CONSTELLATION CONTENT -->
+    <div class="content-container">
+        <div class="constellation-grid">
+            <div class="constellation-card">
+                <img src="/Images/1.jpg" alt="Ursa Major" class="constellation-image">
+                <div class="card-content">
+                    <h2 class="constellation-name">Ursa Major</h2>
+                    <p class="constellation-desc">The Great Bear - One of the most recognizable constellations, containing the famous Big Dipper asterism. Easily visible in the northern sky throughout the year.</p>
+                    <div class="constellation-info">
+                        <div><span class="info-label">Best Viewing:</span> Spring, visible year-round in northern latitudes</div>
+                        <div><span class="info-label">Brightest Star:</span> Alioth (magnitude 1.76)</div>
+                        <div><span class="info-label">Notable Features:</span> Big Dipper, pointer stars to Polaris</div>
+                        <div><span class="info-label">Mythology:</span> Greek myth of Callisto transformed into a bear</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="constellation-card">
+                <img src="/Images/3.jpg" alt="Leo" class="constellation-image">
+                <div class="card-content">
+                    <h2 class="constellation-name">Leo</h2>
+                    <p class="constellation-desc">The Lion - A prominent spring constellation with a distinctive sickle shape representing the lion's mane and head. One of the zodiac constellations.</p>
+                    <div class="constellation-info">
+                        <div><span class="info-label">Best Viewing:</span> Late March to May</div>
+                        <div><span class="info-label">Brightest Star:</span> Regulus (magnitude 1.35)</div>
+                        <div><span class="info-label">Notable Features:</span> Leo Triplet galaxies, Leonid meteor shower</div>
+                        <div><span class="info-label">Mythology:</span> The Nemean Lion slain by Hercules</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="constellation-card">
+                <img src="/Images/2.jpg" alt="Scorpius" class="constellation-image">
+                <div class="card-content">
+                    <h2 class="constellation-name">Scorpius</h2>
+                    <p class="constellation-desc">The Scorpion - A beautiful summer constellation featuring the bright red star Antares, which marks the scorpion's heart. Its curved tail is easily recognizable.</p>
+                    <div class="constellation-info">
+                        <div><span class="info-label">Best Viewing:</span> July to August</div>
+                        <div><span class="info-label">Brightest Star:</span> Antares (magnitude 1.09, red supergiant)</div>
+                        <div><span class="info-label">Notable Features:</span> Rich in star clusters, Milky Way backdrop</div>
+                        <div><span class="info-label">Mythology:</span> The scorpion that killed Orion in Greek myth</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="constellation-card">
+                <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?w=500&q=80" alt="Orion" class="constellation-image">
+                <div class="card-content">
+                    <h2 class="constellation-name">Orion</h2>
+                    <p class="constellation-desc">The Hunter - The brightest winter constellation, famous for its three-star belt and the Orion Nebula visible to the naked eye. Contains multiple bright stars.</p>
+                    <div class="constellation-info">
+                        <div><span class="info-label">Best Viewing:</span> December to February</div>
+                        <div><span class="info-label">Brightest Stars:</span> Rigel (0.13) and Betelgeuse (0.42)</div>
+                        <div><span class="info-label">Notable Features:</span> Orion Nebula (M42), Horsehead Nebula</div>
+                        <div><span class="info-label">Mythology:</span> Mighty hunter from Greek mythology</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="constellation-card">
+                <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659?w=500&q=80" alt="Gemini" class="constellation-image">
+                <div class="card-content">
+                    <h2 class="constellation-name">Gemini</h2>
+                    <p class="constellation-desc">The Twins - Features two bright stars, Castor and Pollux, representing the twin brothers from Greek mythology. A zodiac constellation visible in winter.</p>
+                    <div class="constellation-info">
+                        <div><span class="info-label">Best Viewing:</span> January to March</div>
+                        <div><span class="info-label">Brightest Stars:</span> Pollux (1.14) and Castor (1.58)</div>
+                        <div><span class="info-label">Notable Features:</span> Geminid meteor shower in December</div>
+                        <div><span class="info-label">Mythology:</span> Castor and Pollux, the Dioscuri twins</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="constellation-card">
+                <img src="https://images.unsplash.com/photo-1520034475321-cbe63696469a?w=500&q=80" alt="Aquila" class="constellation-image">
+                <div class="card-content">
+                    <h2 class="constellation-name">Aquila</h2>
+                    <p class="constellation-desc">The Eagle - A summer constellation containing the bright star Altair, one of the vertices of the Summer Triangle along with Vega and Deneb.</p>
+                    <div class="constellation-info">
+                        <div><span class="info-label">Best Viewing:</span> July to September</div>
+                        <div><span class="info-label">Brightest Star:</span> Altair (magnitude 0.76)</div>
+                        <div><span class="info-label">Notable Features:</span> Part of Summer Triangle asterism</div>
+                        <div><span class="info-label">Mythology:</span> Zeus's eagle that carried his thunderbolts</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    // ========== NAVBAR SCRIPT ==========
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.getElementById('navMenu');
+const closeMenu = document.getElementById('closeMenu');
+const dropdowns = document.querySelectorAll('.dropdown');
+
+hamburger.addEventListener('click', () => {
+  navMenu.classList.add('active');
+});
+
+closeMenu.addEventListener('click', () => {
+  navMenu.classList.remove('active');
+});
+
+document.addEventListener('click', (e) => {
+  if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+    navMenu.classList.remove('active');
+  }
+});
+
+if (window.innerWidth <= 768) {
+  dropdowns.forEach(dropdown => {
+    const toggle = dropdown.querySelector('.dropdown-toggle');
+    toggle.addEventListener('click', (e) => {
+      e.preventDefault();
+      dropdown.classList.toggle('active');
+    });
+  });
+}
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    navMenu.classList.remove('active');
+  }
+});
+</script>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>About Astronomy</h3>
+                <p>Explore the wonders of our solar system, planets, stars, and universe. Learn astronomy with interactive and beautiful visuals.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About</a></li>
+                    <li><a href="#">Observations</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column contact-info">
+                <h3>Contact Info</h3>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:support@astronexus.com">support@astronexus.com</a>
+                    </li>
+                    <li><i class="fa-solid fa-phone"></i>
+                        <a href="tel:+923214567890">+92 321 4567890</a>
+                    </li>
+                    <li><i class="fa-solid fa-map-marker-alt"></i>25 Stellar Nexus Avenue, Astroview City, SN 55029</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="bottom-footer">
+            &copy; 2025 Astronomy. All Rights Reserved.
+            <span>Developed By Matrooba Manzoor</span>
+        </div>
+    </footer>
+
+</body>
+</html>

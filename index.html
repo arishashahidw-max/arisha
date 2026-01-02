@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <!-- Font Awesome CDN for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-eN+z5W0n6ecyj+XGJ0Iu7GqODRrszJbYlQ2+Zc70kiTL2I5KkuRzWixoymCrPzZ8J6q9w1Bq8n8eXgIMf2Vb5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+
+<header class="navbar">  
+      <div class="container">  
+        <a href="#" class="logo">
+          <img src="/Images/Logo.png" alt="Logo" class="logo-img">
+          <span>Astronexus</span>
+        </a>
+        
+        <button class="hamburger" id="hamburger">☰</button>
+        
+        <nav id="navMenu">
+            <span class="close-menu" id="closeMenu" style="display: none;">✕</span>
+          <ul class="nav-links">  
+            <li><a href="./index.html" class="nav-link active">Home</a></li>  
+            <li><a href="./planets.html" class="nav-link">Planets</a></li>  
+            
+            <li class="dropdown">  
+              <a href="./stars.html" class="nav-link dropdown-toggle">Stars ♦</a>  
+              <ul class="dropdown-menu">  
+                <li><a href="./constellation.html" class="nav-link">Constellations</a></li>  
+                <li><a href="./comets.html" class="nav-link">Comets</a></li> 
+              </ul>  
+            </li>  
+            
+            <li class="dropdown">  
+              <a href="./universe.html" class="nav-link dropdown-toggle">Universe ♦</a>
+              <ul class="dropdown-menu">  
+                <li><a href="./bigbang theory.html" class="nav-link">Big Bang Theory</a></li>  
+                <li><a href="./evolution of earth.html" class="nav-link">Evolution of Earth</a></li>  
+                <li><a href="./astro.D.html" class="nav-link">Astronomy Developments</a></li>      
+              </ul>  
+            </li>  
+            
+            <li><a href="./about.html" class="nav-link">About</a></li>  
+            <li><a href="./observations.html" class="nav-link">Observations</a></li>  
+            <li><a href="./contact.html" class="nav-link">Contact</a></li>  
+          </ul>  
+        </nav>
+      </div>  
+      <div class="navbar-lights"></div>  
+    </header>
+
+<section class="service-section astro-theme">
+
+    <!-- Background Stars -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <!-- Shooting Stars -->
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+
+    <!-- TEXT LEFT -->
+    <div class="right-content">
+        <h1 class="glow-title">Astronomy</h1>
+
+        <h3 class="sub-title">Introduction</h3>
+        <p>
+            Astronomy is the science of exploring the universe, studying stars, planets, galaxies, and cosmic phenomena.
+            It helps humanity understand the structure, origin, and evolution of celestial objects.
+        </p>
+
+        <p>
+            From tiny dust particles drifting in interstellar space to vast galaxy clusters spanning millions of light-years,
+            astronomy uncovers the mysteries of the cosmos. Observing phenomena like supernovae, black holes,
+            and nebulae reveals the scale and complexity of the universe.
+        </p>
+
+        <p>
+            Through advanced telescopes and space missions, astronomers investigate the Big Bang, dark matter, and
+            the expanding universe. Astronomy inspires curiosity, fuels scientific innovation, and reminds us
+            of our place in the infinite cosmos.
+        </p>
+
+        <!-- NEW ADDITIONAL CONTENT -->
+        <h3 class="sub-title">Deep Space Discoveries</h3>
+        <p>
+            Recent discoveries reveal exoplanets orbiting distant stars, new types of galaxies, and insights
+            into dark energy. These findings help scientists understand how the universe evolves over time.
+        </p>
+
+        <p>
+            Space missions like the James Webb Telescope provide unprecedented views of the early universe,
+            allowing us to see galaxies forming just a few hundred million years after the Big Bang.
+        </p>
+
+        <p>
+            The study of cosmic radiation, gravitational waves, and planetary atmospheres continues to expand
+            our knowledge, bringing us closer to answering fundamental questions about the origin of life
+            and the fate of the cosmos.
+        </p>
+    </div>
+
+
+
+    <!-- CARDS RIGHT SIDe -->
+    <div class="right-cards">
+
+        <div class="card glow">
+            <img class="bg-img" src="/Images/H1.jpg" alt="">
+            <h3>Galaxy Exploration</h3>
+            <p>Explore distant galaxies, nebulae, and cosmic wonders beyond our solar system.</p>
+        </div>
+
+
+        <div class="card glow">
+            <img class="bg-img" src="/Images/H2.jpg" alt="Star Mapping">
+            <h3>Star Mapping</h3>
+            <p>Track the positions, brightness, and movements of stars across the universe.</p>
+        </div>
+
+
+        <div class="card glow">
+            <img class="bg-img" src="/Images/H3.jpg" alt="Space Observation">
+            <h3>Space Observation</h3>
+            <p>Observe planets, moons, and star clusters with advanced telescopes and technology.</p>
+        </div>
+
+        <div class="card glow">
+            <img class="bg-img" src="/Images/H4.jpg" alt="Cosmic Research">
+            <h3>Cosmic Research</h3>
+            <p>Study black holes, dark matter, and the mysteries of deep space phenomena.</p>
+        </div>
+    </div>
+</section>  
+
+ <!-- TIMELINE SECTION -->
+<section class="planets-section astro-theme">
+<!-- Stars & Nebula Background (same as main theme) -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    
+    <!-- ⭐ FLOATING VIDEO CARDS -->
+    <div class="floating-card left-float">
+         <video src="videos/H1.mp4" autoplay muted loop></video>
+    </div>
+    <div class="floating-card right-float">
+         <video src="/videos/H2.mp4" autoplay muted loop></video>
+    </div>
+
+<div class="earth-timeline">
+  <div class="timeline-item">
+    <div class="circle"></div>
+    <p>Age of Earth<br>4.54 billion years</p>
+  </div>
+  <div class="timeline-item">
+    <div class="circle"></div>
+    <p>First Life<br>3.5 billion years ago</p>
+  </div>
+  <div class="timeline-item">
+    <div class="circle"></div>
+    <p>Human Appearance<br>300,000 years ago</p>
+  </div>
+</div>
+</section>
+
+<!-- PLANETS SECTION -->
+<section class="planets-section astro-theme">
+    <!-- Stars Background -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <!-- LEFT SIDE: Title + Buttons -->
+    <div class="planets-left">
+        <h2 class="section-title">Planets of Our Solar System</h2>
+        <div class="planets-btn-wrap">
+            <a href="planets.html" class="btn-outline">Explore Planets</a>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE: Planet Cards (2x2 Grid) -->
+    <div class="planet-cards">
+        <!-- Card 1 -->
+        <div class="planet-card">
+            <img class="bg-img" src="/Images/H5.png" alt="Earth">
+            <video class="bg-video" src="videos/H3.mp4" muted loop></video>
+            <h3>Earth</h3>
+            <p>Our home planet with life and abundant water.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="planet-card">
+            <img class="bg-img" src="/Images/H6.png" alt="Jupiter">
+            <video class="bg-video" src="videos/H4.mp4" muted loop></video>
+            <h3>Jupiter</h3>
+            <p>The largest planet with a giant red storm.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="planet-card">
+            <img class="bg-img" src="/Images/H7.png" alt="Uranus">
+            <video class="bg-video" src="videos/H5.mp4" muted loop></video>
+            <h3>Uranus</h3>
+            <p>Famous for its stunning rings and gas composition.</p>
+        </div>
+
+        <!-- Card 4  -->
+        <div class="planet-card">
+            <img class="bg-img" src="/Images/H8.png" alt="Mars">
+            <video class="bg-video" src="videos/H6.mp4" muted loop></video>
+            <h3>Mars</h3>
+            <p>The red planet with potential for exploration.</p>
+        </div>
+    </div>
+</section>
+
+<script>
+  // ========== NAVBAR SCRIPT ==========
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.getElementById('navMenu');
+const closeMenu = document.getElementById('closeMenu');
+const dropdowns = document.querySelectorAll('.dropdown');
+
+hamburger.addEventListener('click', () => {
+  navMenu.classList.add('active');
+});
+
+closeMenu.addEventListener('click', () => {
+  navMenu.classList.remove('active');
+});
+
+document.addEventListener('click', (e) => {
+  if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+    navMenu.classList.remove('active');
+  }
+});
+
+if (window.innerWidth <= 768) {
+  dropdowns.forEach(dropdown => {
+    const toggle = dropdown.querySelector('.dropdown-toggle');
+    toggle.addEventListener('click', (e) => {
+      e.preventDefault();
+      dropdown.classList.toggle('active');
+    });
+  });
+}
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    navMenu.classList.remove('active');
+  }
+});
+
+ // ==========cards script==========
+const planetCards = document.querySelectorAll('.planet-card');
+
+planetCards.forEach(card => {
+    const video = card.querySelector('video.bg-video');
+
+    card.addEventListener('mouseenter', () => {
+        if (video) video.play();
+    });
+
+    card.addEventListener('mouseleave', () => {
+        if (video) video.pause();
+        if (video) video.currentTime = 0; // rewind video
+    });
+});
+</script>
+
+
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Column 1: About -->
+        <div class="footer-column">
+            <h3>About Astronomy</h3>
+            <p>Explore the wonders of our solar system, planets, stars, and universe. Learn astronomy with interactive and beautiful visuals.</p>
+        </div>
+
+```
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+           <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Observations</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        
+
+         <!-- Column 2: Contact Us -->
+        <div class="footer-column contact-info">
+            <h3>Contact Info</h3>
+            <ul class="contact-list">
+               <li><i class="fa-solid fa-envelope"></i>
+                  <a href="mailto:support@astrospace.com">support@astronexus.com</a>
+               </li>
+               <li><i class="fa-solid fa-phone"></i>
+                  <a href="tel:+923214567890">+92 321 4567890</a>
+               </li>
+               <li><i class="fa-solid fa-map-marker-alt"></i>25 Stellar Nexus Avenue, Astroview City, SN 55029</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<footer>
+<div class="bottom-footer">
+    &copy; 2025 Astronomy. All Rights Reserved.
+     <span>Developed By Astronexus</span>
+</div>
+
+
+</footer>
+
+
+
+</body>
+</html>

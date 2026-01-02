@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planets</title>
+  <!-- Font Awesome CDN for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-eN+z5W0n6ecyj+XGJ0Iu7GqODRrszJbYlQ2+Zc70kiTL2I5KkuRzWixoymCrPzZ8J6q9w1Bq8n8eXgIMf2Vb5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Styles/planets.css">
+</head>
+<body>
+  
+</body>
+</html>
+<header class="navbar">  
+  <div class="container flex">  
+    <a href="#" class="logo">
+       <img src="/Images/Logo.png" alt="Logo" class="logo-img">
+  <span>Astronexus</span>
+    </a>  
+     <button class="hamburger" id="hamburger">☰</button>
+        
+        <nav id="navMenu">
+            <span class="close-menu" id="closeMenu" style="display: none;">✕</span>
+      <ul class="nav-links">  
+        <li><a href="./index.html" class="nav-link">Home</a></li>  
+        <li><a href="./planets.html" class="nav-link active">Planets</a></li>  
+        <li class="dropdown">  
+          <a href="./stars.html" class="nav-link dropdown-toggle">Stars ♦</a>  
+          <ul class="dropdown-menu">  
+            <li><a href="./constellation.html" class="nav-link">Constellations</a></li>  
+            <li><a href="./comets.html" class="nav-link">Comets</a></li>  
+          </ul>  
+        </li>  
+        <li class="dropdown">  
+          <a href="./universe.html" class="nav-link dropdown-toggle">Universe ♦</a>
+          <ul class="dropdown-menu">  
+            <li><a href="./bigbang theory.html" class="nav-link">Big Bang Theory</a></li>  
+            <li><a href="./evolution of earth.html" class="nav-link">Evolution of Earth</a></li>  
+           <li><a href="./astro.D.html" class="nav-link">Astronomy Developments</a></li>      
+          </ul>  
+        </li>  
+        <li><a href="./about.html" class="nav-link">About</a></li>  
+        <li><a href="./" class="nav-link">Observations</a></li>  
+        <li><a href="./contact.html" class="nav-link">Contact</a></li>  
+      </ul>  
+    </nav>  
+  </div>  
+  <div class="navbar-lights"></div>  
+</header>  
+
+<section class="service-section astro-theme">
+
+    <!-- Background Stars -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <!-- Shooting Stars -->
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+
+    <!-- Floating Planets --
+    <video class="planet planet1" autoplay loop muted playsinline>
+        <source src="~/videos/856309-hd_1920_1080_30fps.mp4" type="video/mp4">
+    </video>
+
+    <video class="planet planet2" autoplay loop muted playsinline>
+        <source src="~/videos/854240-hd_1280_720_30fps.mp4" type="video/mp4">
+    </video>
+
+
+   
+
+<!-- HERO -->
+
+<section class="hero">
+  <h1>Explore the Wonders of Our Planets</h1>
+  <p>Discover detailed information, fascinating facts, and stunning visuals for each planet in our solar system.
+</p>
+</section>
+
+<!-- PLANETS CARDS -->
+
+<section class="astro-theme">
+  <div class="planet-card">
+    <img src="/Images/P1.png" alt="Mercury">
+    <h2>Mercury</h2>
+    <p>Mercury is the smallest planet in our solar system and the closest to the Sun. It orbits very fast and experiences extreme temperatures and no real atmosphere.</p>
+    <a href="#mercuryModal" class="details-btn">More Info</a>
+  </div>
+
+  <div class="planet-card">
+    <img src="/Images/P2.png" alt="Venus">
+    <h2>Venus</h2>
+    <p>Venus is often called Earth's twin because of its similar size and composition. It has a thick, toxic atmosphere of carbon dioxide with clouds of sulfuric acid, causing extreme surface temperatures and intense greenhouse effects.</p>
+    <a href="#venusModal" class="details-btn">More Info</a>
+  </div>
+
+  <div class="planet-card">
+    <img src="/Images/P3.png" alt="Earth">
+    <h2>Earth</h2>
+    <p>Earth is the only planet known to support life. It has liquid water, a breathable atmosphere, and diverse ecosystems across land and oceans.</p>
+    <a href="#earthModal" class="details-btn">More Info</a>
+  </div>
+
+  <div class="planet-card">
+    <img src="/Images/P4.png" alt="Mars">
+    <h2>Mars</h2>
+    <p>Mars, the Red Planet, has iron-rich soil and the tallest volcano in the solar system, Olympus Mons. Its thin atmosphere makes surface conditions harsh.</p>
+    <a href="#marsModal" class="details-btn">More Info</a>
+  </div>
+
+  <div class="planet-card">
+    <img src="/Images/P5.png" alt="Jupiter">
+    <h2>Jupiter</h2>
+    <p>Jupiter is the largest planet in our solar system, a gas giant with swirling storms like the Great Red Spot and dozens of moons.</p>
+    <a href="#jupiterModal" class="details-btn">More Info</a>
+  </div>
+
+  <div class="planet-card">
+    <img src="/Images/P6.png" alt="Saturn">
+    <h2>Saturn</h2>
+    <p>Saturn is famous for its spectacular rings made of ice and rock. It's a gas giant with low density and many moons orbiting it.</p>
+    <a href="#saturnModal" class="details-btn">More Info</a>
+  </div>
+
+  <div class="planet-card">
+    <img src="/Images/P7.png" alt="Uranus">
+    <h2>Uranus</h2>
+    <p>Uranus is an ice giant that rotates on its side. It has faint rings, a cold atmosphere, and a blue-green color due to methane gas.</p>
+    <a href="#uranusModal" class="details-btn">More Info</a>
+  </div>
+
+  <div class="planet-card">
+    <img src="/Images/P8.png" alt="Neptune">
+    <h2>Neptune</h2>
+    <p>Neptune, the farthest planet, is an ice giant with deep blue color, strong winds, and a dynamic atmosphere with storms and clouds.</p>
+    <a href="#neptuneModal" class="details-btn">More Info</a>
+  </div>
+</section>
+</section>
+
+<!-- MERCURY MODAL -->
+<div id="mercuryModal" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close-btn">&times;</a>
+    <div class="modal-body">
+      
+      <!-- Planet Details -->
+      <div class="planet-details">
+        <h2>Mercury</h2>
+
+        <!-- Discovery -->
+        <h3>Discovered by / When:</h3>
+        <p>Mercury has been known since ancient times due to its visibility from Earth. Its detailed 
+          surface mapping was first done by MESSENGER (launched 2004), which orbited Mercury from 
+          2011 to 2015 and revealed much about its geology and environment.</p>
+
+        <!-- Size & Mass -->
+        <h3>Size & Mass:</h3>
+        <ul>
+          <li>Radius: ~2,440 km</li>
+          <li>Diameter: ~4,880 km</li>
+          <li>Mass: ~3.30 × 10<sup>23</sup> kg</li>
+          <li>Gravity: ~3.7 m/s² (≈38% of Earth’s gravity)</li>
+        </ul>
+
+        <!-- Distance & Orbital/Rotation Periods -->
+        <h3>Distance from Sun & Orbital / Rotational Periods:</h3>
+        <ul>
+          <li>Mean distance from Sun: ~57.9 million km (0.39 AU)</li>
+          <li>Orbital period (year): ~88 Earth days</li>
+          <li>Rotation period (sidereal day): ~58.6 Earth days</li>
+          <li>Solar day (sunrise to sunrise): ~176 Earth days</li>
+        </ul>
+
+        <!-- Atmosphere -->
+        <h3>Atmosphere:</h3>
+        <p>Mercury has almost no real atmosphere — just a very thin exosphere composed of trace gases 
+          like sodium, helium, oxygen, and others.</p>
+
+        <!-- Temperature -->
+        <h3>Temperature (Surface):</h3>
+        <ul>
+          <li>Day: up to ~430 °C (800 °F)</li>
+          <li>Night: down to ~–180 °C (–290 °F)</li>
+        </ul>
+
+        <!-- Missions -->
+        <h3>Missions (NASA & others):</h3>
+        <ul>
+          <li>Mariner 10 — provided first close‑up images of Mercury in 1974‑75.</li>
+          <li>MESSENGER — orbited Mercury 2011‑2015, mapped surface, found evidence of water‑ice in polar craters, studied magnetic field, etc.</li>
+        </ul>
+
+        <!-- Fun Fact -->
+        <h3>Fun Fact / Unique Features:</h3>
+        <ul>
+          <li>Mercury has a very large metallic core, which makes up ~85% of its radius.</li>
+          <li>Because of its eccentric orbit and slow rotation, a single day‑night cycle lasts about 176 Earth days — almost twice as long as its year!</li>
+        </ul>
+
+        <!-- Moons -->
+        <h3>Moons:</h3>
+        <p>None — Mercury doesn't have any natural satellites.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- VENUS MODAL -->
+<div id="venusModal" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close-btn">&times;</a>
+    <div class="modal-body">
+
+      <!-- Planet Rotation Image -->
+      <div class="planet-rotation">
+        <img src="planets page images/download-removebg-preview (1).png" alt="Venus">
+      </div>
+
+      <!-- Planet Details -->
+      <div class="planet-details">
+        <h2>Venus</h2>
+
+        <!-- Discovery -->
+        <h3>Discovered by / When:</h3>
+        <p>Venus has been known since ancient times due to its bright visibility in the sky. Its surface 
+          is covered with thick clouds of sulfuric acid and volcanic features. Detailed studies of Venus 
+          were conducted by missions such as Mariner 2 (1962) and the Venera series (USSR, 1961–1984), 
+          which revealed its extreme greenhouse effect, surface temperatures, and atmospheric 
+          composition.</p>
+
+         <!-- Size & Mass -->
+        <h3>Size & Mass:</h3>
+        <ul>
+          <li>Radius: ~6,051 km</li>
+          <li>Diameter: ~12,104 km</li>
+          <li>Mass: ~4.87 × 10<sup>24</sup> kg</li>
+          <li>Gravity: ~8.87 m/s²</li>
+        </ul>
+
+        <!-- Distance & Orbital/Rotation Periods -->
+        <h3>Distance & Orbital / Rotation Periods:</h3>
+        <ul>
+          <li>Mean distance from Sun: ~108 million km</li>
+          <li>Orbital period: ~225 Earth days</li>
+          <li>Rotation period: ~243 Earth days (retrograde, opposite direction)</li>
+        </ul>
+
+        <!-- Atmosphere -->
+        <h3>Atmosphere:</h3>
+        <p>Venus has a thick atmosphere of CO₂ with clouds of sulfuric acid, causing extreme greenhouse
+           heating. :contentReference[oaicite:1]{index=1}</p>
+
+        <!-- Temperature -->
+        <h3>Temperature (Surface):</h3>
+        <ul>
+          <li>Day: up to ~465 °C (869 °F)</li>
+          <li>Night: ~465 °C (869 °F) — almost constant due to thick atmosphere</li>
+        </ul>
+
+        <!-- Missions (NASA & others) -->
+        <h3>Missions (NASA & others):</h3>
+        <ul>
+          <li>Mariner 2 — first successful flyby of Venus in 1962, measured temperature and atmosphere.</li>
+          <li>Venera series (USSR, 1961–1984) — first landers on Venus, mapped surface, studied atmosphere and pressure.</li>
+          <li>Magellan (NASA, 1989–1994) — mapped Venus’ surface with radar, revealed volcanic features and surface geology.</li>
+        </ul>
+
+        <!-- Fun Fact / Unique Features -->
+        <h3>Fun Fact / Unique Features:</h3>
+        <ul>
+          <li>Venus rotates in a retrograde direction — opposite to most planets in the Solar System.</li>
+          <li>A single day on Venus (one full rotation) is longer than its year (one orbit around the Sun).</li>
+          <li>Venus has the hottest surface of any planet in the Solar System due to its extreme greenhouse effect.</li>
+        </ul>
+
+        <!-- Moons -->
+        <h3>Moons:</h3>
+        <p>None — Venus has no natural satellites. </p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- EARTH MODAL -->
+<div id="earthModal" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close-btn">&times;</a>
+    <div class="modal-body">
+
+      <!-- Planet Rotation Image -->
+      <div class="planet-rotation">
+        <img src="planets page images/earth-image-removebg-preview.png" alt="Earth">
+      </div>
+
+      <!-- Planet Details -->
+      <div class="planet-details">
+        <h2>Earth</h2>
+
+        <!-- Discovery -->
+        <h3>Discovered by / When:</h3>
+        <p>Earth is the planet we inhabit. While humans did not “discover” it, scientific understanding 
+        of Earth as a planet in the Solar System developed during the 16th century. "Nicolaus Copernicus"
+         proposed the heliocentric model, and later scientists studied its size, orbit, atmosphere, and 
+         ecosystems, shaping modern planetary science.</p>
+
+        <!-- Size & Mass -->
+        <h3>Size & Mass:</h3>
+        <ul>
+          <li>Radius: ~6,371 km</li>
+          <li>Diameter: ~12,742 km</li>
+          <li>Mass: ~5.97 × 10<sup>24</sup> kg</li>
+          <li>Gravity: ~9.8 m/s²</li>
+        </ul>
+
+        <!-- Distance & Orbital / Rotation Periods -->
+        <h3>Distance from Sun & Orbital / Rotational Periods:</h3>
+        <ul>
+          <li>Mean distance from Sun: ~149.6 million km (1 AU)</li>
+          <li>Orbital period (year): ~365.25 Earth days</li>
+          <li>Rotation period (sidereal day): ~24 hours</li>
+          <li>Solar day (sunrise to sunrise): ~24 hours</li>
+        </ul>
+
+        <!-- Atmosphere -->
+        <h3>Atmosphere:</h3>
+        <p>Earth has a breathable atmosphere composed mainly of nitrogen (~78%) and oxygen (~21%), with 
+          trace amounts of other gases. This atmosphere supports life and regulates temperature.</p>
+
+        <!-- Temperature -->
+        <h3>Temperature (Surface):</h3>
+        <ul>
+          <li>Day: varies widely by region, average ~15 °C (59 °F)</li>
+          <li>Night: varies widely by region, average ~15 °C (59 °F)</li>
+        </ul>
+
+        <!-- Missions -->
+        <h3>Missions (NASA & others):</h3>
+        <ul>
+          <li>Earth observation satellites — monitor climate, weather, and natural disasters.</li>
+          <li>Space Shuttle & ISS missions — study Earth's atmosphere, magnetosphere, and biosphere.</li>
+        </ul>
+
+        <!-- Fun Fact -->
+        <h3>Fun Fact / Unique Features:</h3>
+        <ul>
+          <li>Earth is the only known planet to support life.</li>
+          <li>About 71% of Earth's surface is covered by water.</li>
+          <li>Earth has a magnetic field that protects it from solar wind.</li>
+        </ul>
+
+        <!-- Moons -->
+        <h3>Moons:</h3>
+        <p>One — The Moon, which affects tides and stabilizes Earth's axial tilt.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- MARS MODAL -->
+<div id="marsModal" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close-btn">&times;</a>
+    <div class="modal-body">
+
+      <!-- Planet Rotation Image -->
+      <div class="planet-rotation">
+        <img src="planets page images/mars-removebg-preview.png" alt="Mars">
+      </div>
+
+      <!-- Planet Details -->
+      <div class="planet-details">
+        <h2>Mars</h2>
+
+        <!-- Discovery -->       
+          <h3>Discovered by / When:</h3>
+          <p>Mars has been known since ancient times due to its reddish color, observed by Babylonians, 
+            Egyptians, Greeks, and Romans. "Galileo Galilei" made the first telescopic observations in 
+            1610, discovering surfacefeatures and two moons (Phobos and Deimos discovered later in 1877 
+            by Asaph Hall). Modern spacecraft have provided detailed mapping of its surface, atmosphere, 
+            and climate.</p>
+
+        <!-- Size & Mass -->
+        <h3>Size & Mass:</h3>
+        <ul>
+          <li>Radius: ~3,390 km</li>
+          <li>Diameter: ~6,780 km</li>
+          <li>Mass: ~6.42 × 10<sup>23</sup> kg</li>
+          <li>Gravity: ~3.71 m/s² (≈38% of Earth’s gravity)</li>
+        </ul>
+
+        <!-- Distance & Orbital / Rotation Periods -->
+        <h3>Distance from Sun & Orbital / Rotational Periods:</h3>
+        <ul>
+          <li>Mean distance from Sun: ~227.9 million km (1.52 AU)</li>
+          <li>Orbital period (year): ~687 Earth days</li>
+          <li>Rotation period (sidereal day): ~24.6 hours</li>
+          <li>Solar day (sunrise to sunrise): ~24.6 hours</li>
+        </ul>
+
+        <!-- Atmosphere -->
+        <h3>Atmosphere:</h3>
+        <p>Mars has a thin atmosphere composed mainly of carbon dioxide (~95%), nitrogen (~2.7%), and 
+          argon (~1.6%). It provides little protection from solar radiation and contributes to extreme 
+          temperature variations.</p>
+
+        <!-- Temperature -->
+        <h3>Temperature (Surface):</h3>
+        <ul>
+          <li>Day: up to ~20 °C (68 °F) near equator</li>
+          <li>Night: down to ~–125 °C (–193 °F) near poles</li>
+        </ul>
+
+        <!-- Missions -->
+        <h3>Missions (NASA & others):</h3>
+        <ul>
+          <li>Mars Pathfinder (1997) — deployed Sojourner rover to explore surface.</li>
+          <li>Mars Exploration Rovers (Spirit & Opportunity, 2004) — studied geology and searched for water evidence.</li>
+          <li>Mars Science Laboratory (Curiosity, 2012–present) — ongoing studies of habitability and climate.</li>
+        </ul>
+
+        <!-- Fun Fact -->
+        <h3>Fun Fact / Unique Features:</h3>
+        <ul>
+          <li>Mars has the tallest volcano in the Solar System — Olympus Mons (~22 km high).</li>
+          <li>It has the deepest canyon — Valles Marineris (~4,000 km long).</li>
+          <li>Its red color comes from iron oxide (rust) on the surface.</li>
+        </ul>
+
+        <!-- Moons -->
+        <h3>Moons:</h3>
+        <p>Two — Phobos and Deimos, small irregularly shaped satellites.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- JUPITER MODAL -->
+<div id="jupiterModal" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close-btn">&times;</a>
+    <div class="modal-body">
+
+      <!-- Planet Rotation Image -->
+      <div class="planet-rotation">
+        <img src="planets page images/jupitar_image-removebg-preview.png" alt="Jupiter">
+      </div>
+
+      <!-- Planet Details -->
+      <div class="planet-details">
+        <h2>Jupiter</h2>
+
+        <!-- Discovery -->
+        <h3>Discovered by / When:</h3>
+        <p>Jupiter has been visible since ancient times. "Galileo Galilei" first observed it through a 
+          telescope in 1610, discovering the four largest moons: Io, Europa, Ganymede, and Callisto. 
+          Subsequent telescopic and spacecraft observations revealed its massive storms, bands, and 
+          intricate moon system, making it one of the most studied planets in the Solar System.</p>
+
+        <!-- Size & Mass -->
+        <h3>Size & Mass:</h3>
+        <ul>
+          <li>Radius: ~69,911 km</li>
+          <li>Diameter: ~139,822 km</li>
+          <li>Mass: ~1.90 × 10<sup>27</sup> kg</li>
+          <li>Gravity: ~24.79 m/s²</li>
+        </ul>
+
+        <!-- Distance & Orbital / Rotation Periods -->
+        <h3>Distance from Sun & Orbital / Rotational Periods:</h3>
+        <ul>
+          <li>Mean distance from Sun: ~778.5 million km (5.2 AU)</li>
+          <li>Orbital period (year): ~11.86 Earth years</li>
+          <li>Rotation period (sidereal day): ~9.9 hours</li>
+          <li>Solar day: ~9.9 hours</li>
+        </ul>
+
+        <!-- Atmosphere -->
+        <h3>Atmosphere:</h3>
+        <p>Jupiter has a thick atmosphere composed mainly of hydrogen (~90%) and helium (~10%), with 
+          trace amounts of methane, ammonia, and water vapor. Its atmosphere features colorful bands, 
+          massive storms, and the Great Red Spot.</p>
+
+        <!-- Temperature -->
+        <h3>Temperature (Surface):</h3>
+        <ul>
+          <li>Cloud tops: ~–145 °C (–234 °F)</li>
+          <li>Interior: up to ~24,000 °C (43,000 °F)</li>
+        </ul>
+
+        <!-- Missions -->
+        <h3>Missions (NASA & others):</h3>
+        <ul>
+          <li>Pioneer 10 & 11 (1973–1974) — first flybys of Jupiter.</li>
+          <li>Voyager 1 & 2 (1979) — detailed study of atmosphere and moons.</li>
+          <li>Galileo (1995–2003) — orbiter that studied atmosphere, magnetic field, and moons.</li>
+          <li>Juno (2016–present) — ongoing studies of magnetic field, atmosphere, and internal structure.</li>
+        </ul>
+
+        <!-- Fun Fact -->
+        <h3>Fun Fact / Unique Features:</h3>
+        <ul>
+          <li>Jupiter is the largest planet in the Solar System.</li>
+          <li>It has a very strong magnetic field, 20,000 times stronger than Earth’s.</li>
+          <li>It has over 95 known moons, including Ganymede, the largest moon in the Solar System.</li>
+        </ul>
+
+        <!-- Moons -->
+        <h3>Moons:</h3>
+        <p>Over 95 — including Ganymede, Callisto, Io, and Europa.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SATURN MODAL -->
+<div id="saturnModal" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close-btn">&times;</a>
+    <div class="modal-body">
+
+      <!-- Planet Rotation Image -->
+      <div class="planet-rotation">
+        <img src="planets page images/saturnspokesopo2305a-removebg-preview.png" alt="Saturn">
+      </div>
+
+      <!-- Planet Details -->
+      <div class="planet-details">
+        <h2>Saturn</h2>
+
+        <!-- Discovery -->
+        <h3>Discovered by / When:</h3>
+       <p>Saturn has been known since ancient times because of its visibility/brightness in the night sky. 
+        "Galileo Galilei" observed its rings through a telescope in 1610, although he could not clearly 
+        distinguish them. Christiaan Huygens (1655) correctly identified Saturn's rings and discovered 
+        its moon Titan. Later missions, including Voyager and Cassini, studied its rings, moons, and 
+        atmosphere in detail.</p>
+
+        <!-- Size & Mass -->
+        <h3>Size & Mass:</h3>
+        <ul>
+          <li>Radius: ~58,232 km</li>
+          <li>Diameter: ~116,464 km</li>
+          <li>Mass: ~5.68 × 10<sup>26</sup> kg</li>
+          <li>Gravity: ~10.44 m/s²</li>
+        </ul>
+
+        <!-- Distance & Orbital / Rotation Periods -->
+        <h3>Distance from Sun & Orbital / Rotational Periods:</h3>
+        <ul>
+          <li>Mean distance from Sun: ~1.43 billion km (9.58 AU)</li>
+          <li>Orbital period (year): ~29.5 Earth years</li>
+          <li>Rotation period (sidereal day): ~10.7 hours</li>
+          <li>Solar day: ~10.7 hours</li>
+        </ul>
+
+        <!-- Atmosphere -->
+        <h3>Atmosphere:</h3>
+        <p>Saturn's atmosphere is composed primarily of hydrogen (~96%) and helium (~3%), with traces of 
+          methane, ammonia, and water vapor. It has strong winds, storms, and banded cloud patterns.</p>
+
+        <!-- Temperature -->
+        <h3>Temperature (Surface):</h3>
+        <ul>
+          <li>Cloud tops: ~–178 °C (–288 °F)</li>
+          <li>Interior: up to ~11,700 °C (21,000 °F)</li>
+        </ul>
+
+        <!-- Missions -->
+        <h3>Missions (NASA & others):</h3>
+        <ul>
+          <li>Pioneer 11 (1979) — first close flyby of Saturn, studied rings and atmosphere.</li>
+          <li>Voyager 1 & 2 (1980–1981) — detailed imaging of rings, moons, and atmosphere.</li>
+          <li>Cassini–Huygens (2004–2017) — orbiter and lander mission, studied rings, atmosphere, and moons extensively.</li>
+        </ul>
+
+        <!-- Fun Fact -->
+        <h3>Fun Fact / Unique Features:</h3>
+        <ul>
+          <li>Saturn is famous for its prominent and complex ring system.</li>
+          <li>It is the least dense planet in the Solar System; it would float in water.</li>
+          <li>Saturn has over 80 known moons, including Titan, which has a dense atmosphere.</li>
+        </ul>
+
+        <!-- Moons -->
+        <h3>Moons:</h3>
+        <p>Over 80 — including Titan, Rhea, Iapetus, and Enceladus.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- URANUS MODAL -->
+<div id="uranusModal" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close-btn">&times;</a>
+    <div class="modal-body">
+
+      <!-- Planet Rotation Image -->
+      <div class="planet-rotation">
+        <img src="planets page images/images-removebg-preview.png" alt="Uranus">
+      </div>
+
+      <!-- Planet Details -->
+      <div class="planet-details">
+        <h2>Uranus</h2>
+
+        <!-- Discovery -->
+        <h3>Discovered by / When:</h3>
+        <p>Uranus was discovered by "William Herschel" in 1781, expanding the known Solar System. Its 
+          unique sideways rotation and faint ring system were revealed later through telescopic and 
+          spacecraft observations, including Voyager 2 in 1986.</p>
+
+        <!-- Size & Mass -->
+        <h3>Size & Mass:</h3>
+        <ul>
+          <li>Radius: ~25,362 km</li>
+          <li>Diameter: ~50,724 km</li>
+          <li>Mass: ~8.68 × 10<sup>25</sup> kg</li>
+          <li>Gravity: ~8.69 m/s²</li>
+        </ul>
+
+        <!-- Distance & Orbital / Rotation Periods -->
+        <h3>Distance from Sun & Orbital / Rotational Periods:</h3>
+        <ul>
+          <li>Mean distance from Sun: ~2.87 billion km (19.2 AU)</li>
+          <li>Orbital period (year): ~84 Earth years</li>
+          <li>Rotation period (sidereal day): ~17.2 hours</li>
+          <li>Solar day: ~17.2 hours</li>
+        </ul>
+
+        <!-- Atmosphere -->
+        <h3>Atmosphere:</h3>
+        <p>Uranus has an atmosphere composed mainly of hydrogen (~83%), helium (~15%), and methane (~2%). 
+          Methane gives it a blue-green color. The planet has faint cloud bands and seasonal variations 
+          due to its extreme axial tilt.</p>
+
+        <!-- Temperature -->
+        <h3>Temperature (Surface):</h3>
+        <ul>
+          <li>Cloud tops: ~–224 °C (–371 °F)</li>
+          <li>Interior: up to ~7,000 °C (12,600 °F)</li>
+        </ul>
+
+        <!-- Missions -->
+        <h3>Missions (NASA & others):</h3>
+        <ul>
+          <li>Voyager 2 (1986) — only spacecraft to visit Uranus, provided images of the planet, rings, and moons.</li>
+          <li>Hubble Space Telescope — continues to study atmosphere, weather patterns, and rings from Earth orbit.</li>
+        </ul>
+
+        <!-- Fun Fact -->
+        <h3>Fun Fact / Unique Features:</h3>
+        <ul>
+          <li>Uranus rotates on its side, making its axial tilt ~98° — almost horizontal.</li>
+          <li>It has faint rings and 27 known moons.</li>
+          <li>Extreme seasonal changes occur due to its tilted rotation axis.</li>
+        </ul>
+
+        <!-- Moons -->
+        <h3>Moons:</h3>
+        <p>27 known moons — including Titania, Oberon, Miranda, and Ariel.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NEPTUNE MODAL -->
+<div id="neptuneModal" class="modal">
+  <div class="modal-content">
+    <a href="#" class="close-btn">&times;</a>
+    <div class="modal-body">
+
+      <!-- Planet Rotation Image -->
+      <div class="planet-rotation">
+        <img src="planets page images/Neptune_Full-removebg-preview.png" alt="Neptune">
+      </div>
+
+      <!-- Planet Details -->
+      <div class="planet-details">
+        <h2>Neptune</h2>
+
+        <!-- Discovery -->
+        <h3>Discovered by / When:</h3>
+        <p>Neptune was discovered on September 23, 1846, by "Johann Galle" and "Heinrich d'Arrest", based 
+          on predictions by Urbain Le Verrier. Observations and later spacecraft studies revealed its 
+          dynamic atmosphere, strong winds, and system of moons.</p>
+
+        <!-- Size & Mass -->
+        <h3>Size & Mass:</h3>
+        <ul>
+          <li>Radius: ~24,622 km</li>
+          <li>Diameter: ~49,244 km</li>
+          <li>Mass: ~1.02 × 10<sup>26</sup> kg</li>
+          <li>Gravity: ~11.15 m/s²</li>
+        </ul>
+
+        <!-- Distance & Orbital / Rotation Periods -->
+        <h3>Distance from Sun & Orbital / Rotational Periods:</h3>
+        <ul>
+          <li>Mean distance from Sun: ~4.5 billion km (30.1 AU)</li>
+          <li>Orbital period (year): ~164.8 Earth years</li>
+          <li>Rotation period (sidereal day): ~16.1 hours</li>
+          <li>Solar day: ~16.1 hours</li>
+        </ul>
+
+        <!-- Atmosphere -->
+        <h3>Atmosphere:</h3>
+        <p>Neptune’s atmosphere is mostly hydrogen (~80%), helium (~19%), and methane (~1.5%), giving it 
+          a deep blue color. It has strong winds, storms, and visible cloud patterns.</p>
+
+        <!-- Temperature -->
+        <h3>Temperature (Surface):</h3>
+        <ul>
+          <li>Cloud tops: ~–214 °C (–353 °F)</li>
+          <li>Interior: up to ~7,000 °C (12,600 °F)</li>
+        </ul>
+
+        <!-- Missions -->
+        <h3>Missions (NASA & others):</h3>
+        <ul>
+          <li>Voyager 2 (1989) — only spacecraft to visit Neptune, provided images of the planet, rings, and moons.</li>
+          <li>Hubble Space Telescope — continues to monitor storms and atmosphere from Earth orbit.</li>
+        </ul>
+
+        <!-- Fun Fact -->
+        <h3>Fun Fact / Unique Features:</h3>
+        <ul>
+          <li>Neptune has the strongest winds in the Solar System, reaching up to 2,100 km/h.</li>
+          <li>It has 14 known moons, including Triton, which orbits in a retrograde direction.</li>
+          <li>Despite its distance, Neptune has visible cloud features and storms.</li>
+        </ul>
+
+        <!-- Moons -->
+        <h3>Moons:</h3>
+        <p>14 known moons — including Triton, Nereid, and Proteus.</p>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ========== NAVBAR SCRIPT ==========
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.getElementById('navMenu');
+const closeMenu = document.getElementById('closeMenu');
+const dropdowns = document.querySelectorAll('.dropdown');
+
+hamburger.addEventListener('click', () => {
+  navMenu.classList.add('active');
+});
+
+closeMenu.addEventListener('click', () => {
+  navMenu.classList.remove('active');
+});
+
+document.addEventListener('click', (e) => {
+  if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+    navMenu.classList.remove('active');
+  }
+});
+
+if (window.innerWidth <= 768) {
+  dropdowns.forEach(dropdown => {
+    const toggle = dropdown.querySelector('.dropdown-toggle');
+    toggle.addEventListener('click', (e) => {
+      e.preventDefault();
+      dropdown.classList.toggle('active');
+    });
+  });
+}
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    navMenu.classList.remove('active');
+  }
+});
+</script>
+
+<!-- footer section -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Column 1: About -->
+        <div class="footer-column">
+            <h3>About Astronomy</h3>
+            <p>Explore the wonders of our solar system, planets, stars, and universe. Learn astronomy with interactive and beautiful visuals.</p>
+        </div>
+
+```
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+           <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Observations</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        
+
+         <!-- Column 2: Contact Us -->
+        <div class="footer-column contact-info">
+            <h3>Contact Info</h3>
+            <ul class="contact-list">
+               <li><i class="fa-solid fa-envelope"></i>
+                  <a href="mailto:support@astrospace.com">support@astronexus.com</a>
+               </li>
+               <li><i class="fa-solid fa-phone"></i>
+                  <a href="tel:+923214567890">+92 321 4567890</a>
+               </li>
+               <li><i class="fa-solid fa-map-marker-alt"></i>25 Stellar Nexus Avenue, Astroview City, SN 55029</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<footer>
+<div class="bottom-footer">
+    &copy; 2025 Astronomy. All Rights Reserved.
+     <span>Developed By Astronexus</span>
+</div>
+</footer>
+
+
+</body>
+</html>

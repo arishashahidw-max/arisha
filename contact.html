@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/Styles/contact.css">
+  </head>
+<body>
+   <!--Star Background -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+    
+    <!-- Shooting Stars -->
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+    <div class="shooting-star"></div>
+
+     <header class="navbar">  
+  <div class="container flex">  
+    <a href="#" class="logo">
+       <img src="/Images/Logo.png" alt="Logo" class="logo-img">
+  <span>Astronexus</span>
+    </a> 
+     <button class="hamburger" id="hamburger">☰</button>
+        
+        <nav id="navMenu">
+            <span class="close-menu" id="closeMenu" style="display: none;">✕</span> 
+      <ul class="nav-links">  
+        <li><a href="./index.html" class="nav-link">Home</a></li>  
+        <li><a href="./planets.html" class="nav-link">Planets</a></li>  
+        <li class="dropdown">  
+          <a href="./stars.html" class="nav-link dropdown-toggle">Stars ♦</a>  
+          <ul class="dropdown-menu">  
+            <li><a href="./constellation.html" class="nav-link">Constellations</a></li>  
+            <li><a href="./comets.html" class="nav-link">Comets</a></li>     
+          </ul>  
+        </li>  
+        <li class="dropdown">  
+          <a href="./universe.html" class="nav-link dropdown-toggle">Universe ♦</a>  
+          <ul class="dropdown-menu">    
+            <li><a href="./bigbang theory.html" class="nav-link">Big Bang Theory</a></li>  
+            <li><a href="./evolution of earth.html" class="nav-link">Evolution of Earth</a></li> 
+           <li><a href="./astro.D.html" class="nav-link">Astronomy Developments</a></li>       
+          </ul>  
+        </li>  
+        <li><a href="./about.html" class="nav-link">About</a></li>  
+        <li><a href="./observations.html" class="nav-link">Observations</a></li>  
+        <li><a href="./contact.html" class="nav-link active">Contact</a></li>  
+      </ul>  
+    </nav>  
+  </div>  
+  <div class="navbar-lights"></div>
+  </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <h1 class="section-title">Get In Touch</h1>
+        
+        <div class="contact-container">
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h2 style="color: #f5e9a3; margin-bottom: 20px; text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);">Send us a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name">
+                         <small class="error"></small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                         <small class="error"></small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+92 XXX XXXXXXX">
+                         <small class="error"></small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="What is this about?">
+                         <small class="error"></small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" required placeholder="Tell us more..."></textarea>
+                         <small class="error"></small>
+                    </div>
+
+                    <!-- SUCCESS MESSAGE -->
+                     <div class="success-message" id="successMsg">
+                         ✅ Your message has been sent successfully!  
+                         We'll contact you soon ✨
+                     </div>
+                    
+                    <button type="submit" class="submit-btn">Send Message ✨</button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3>📍 Our Location</h3>
+                    <p>123 Galaxy Street<br>Karachi, Sindh, Pakistan</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>📞 Call Us</h3>
+                    <p>
+                        <a href="tel:+923001234567">+92 300 1234567</a><br>
+                        <a href="tel:+923211234567">+92 321 1234567</a>
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>✉️ Email Us</h3>
+                    <p>
+                        <a href="mailto:info@astro.com">info@astro.com</a><br>
+                        <a href="mailto:support@astro.com">support@astro.com</a>
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🌐 Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <h3>⏰ Business Hours</h3>
+                    <p>
+                        Monday - Friday: 9:00 AM - 6:00 PM<br>
+                        Saturday: 10:00 AM - 4:00 PM<br>
+                        Sunday: Closed
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Map Section - ASTRONOMY SPACE MAP -->
+        <div class="map-section">
+
+            <iframe src="https://www.solarsystemscope.com/iframe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+
+            </iframe>  
+        </div>
+    </section>
+
+    <!-- Footer -->
+     
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Column 1: About -->
+        <div class="footer-column">
+            <h3>About Astronomy</h3>
+            <p>Explore the wonders of our solar system, planets, stars, and universe. Learn astronomy with interactive and beautiful visuals.</p>
+        </div>
+        
+```
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+           <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Observations</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 2: Contact Us -->
+        <div class="footer-column contact-info">
+            <h3>Contact Info</h3>
+            <ul class="contact-list">
+               <li><i class="fa-solid fa-envelope"></i>
+                  <a href="mailto:support@astrospace.com">support@astronexus.com</a>
+               </li>
+               <li><i class="fa-solid fa-phone"></i>
+                  <a href="tel:+923214567890">+92 321 4567890</a>
+               </li>
+               <li><i class="fa-solid fa-map-marker-alt"></i>25 Stellar Nexus Avenue, Astroview City, SN 55029</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<footer>
+<div class="bottom-footer">
+    &copy; 2025 Astronomy. All Rights Reserved.
+     <span>Developed By Astronexus</span>
+</div>
+
+
+</footer>
+
+    <script>
+// ========== NAVBAR SCRIPT ==========
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.getElementById('navMenu');
+const closeMenu = document.getElementById('closeMenu');
+const dropdowns = document.querySelectorAll('.dropdown');
+
+hamburger.addEventListener('click', () => {
+  navMenu.classList.add('active');
+});
+
+closeMenu.addEventListener('click', () => {
+  navMenu.classList.remove('active');
+});
+
+document.addEventListener('click', (e) => {
+  if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+    navMenu.classList.remove('active');
+  }
+});
+
+if (window.innerWidth <= 768) {
+  dropdowns.forEach(dropdown => {
+    const toggle = dropdown.querySelector('.dropdown-toggle');
+    toggle.addEventListener('click', (e) => {
+      e.preventDefault();
+      dropdown.classList.toggle('active');
+    });
+  });
+}
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    navMenu.classList.remove('active');
+  }
+});
+
+// ========== Card Section ==========
+const form = document.getElementById("contactForm");
+const successMsg = document.getElementById("successMsg");
+
+form.addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  let valid = true;
+  successMsg.style.display = "none";
+
+  const name = document.getElementById("name");
+  const email = document.getElementById("email");
+  const phone = document.getElementById("phone");
+  const subject = document.getElementById("subject");
+  const message = document.getElementById("message");
+
+  clearErrors();
+
+  // Name – alphabets only
+  if (!/^[a-zA-Z\s]+$/.test(name.value.trim())) {
+    showError(name, "Name can contain letters only");
+    valid = false;
+  }
+
+  // Email
+  if (!/^\S+@\S+\.\S+$/.test(email.value.trim())) {
+    showError(email, "Please enter a valid email address");
+    valid = false;
+  }
+
+  // Phone – numbers only
+  if (phone.value && !/^[0-9+]+$/.test(phone.value.trim())) {
+    showError(phone, "Phone number must contain digits only");
+    valid = false;
+  }
+
+  if (subject.value.trim() === "") {
+    showError(subject, "Subject is required");
+    valid = false;
+  }
+
+  if (message.value.trim() === "") {
+    showError(message, "Message is required");
+    valid = false;
+  }
+
+  if (valid) {
+    successMsg.style.display = "block";
+    form.reset();
+
+    setTimeout(() => {
+      successMsg.style.display = "none";
+    }, 4000);
+  }
+});
+
+function showError(input, msg) {
+  input.nextElementSibling.innerText = msg;
+}
+
+function clearErrors() {
+  document.querySelectorAll(".error").forEach(el => el.innerText = "");
+}
+</script>
+
+</html>
+
+</body> 

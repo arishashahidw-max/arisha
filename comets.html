@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comets</title>
+     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;800&display=swap" rel="stylesheet">
+     <!-- Font Awesome CDN for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-eN+z5W0n6ecyj+XGJ0Iu7GqODRrszJbYlQ2+Zc70kiTL2I5KkuRzWixoymCrPzZ8J6q9w1Bq8n8eXgIMf2Vb5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="observations.css">
+     <link rel="stylesheet" href="Styles/comets.css">
+
+<body>
+    <header class="navbar">  
+  <div class="container flex">  
+    <a href="#" class="logo">
+       <img src="Images/Logo.png" alt="Logo" class="logo-img">
+  <span>Astronexus</span>
+    </a>   <button class="hamburger" id="hamburger">☰</button>
+        
+        <nav id="navMenu">
+            <span class="close-menu" id="closeMenu" style="display: none;">✕</span> 
+      <ul class="nav-links">  
+        <li><a href="/index.html" class="nav-link">Home</a></li>  
+        <li><a href="/planets.html" class="nav-link">Planets</a></li>  
+        <li class="dropdown">  
+          <a href="./stars.html" class="nav-link dropdown-toggle">Stars ♦</a>  
+          <ul class="dropdown-menu">  
+            <li><a href="/constellation.html" class="nav-link">Constellations</a></li>  
+            <li><a href="/comets.html" class="nav-link active">Comets</a></li>    
+          </ul>  
+        </li>  
+        <li class="dropdown">  
+          <a href="/universe.html" class="nav-link dropdown-toggle">Universe ♦</a>  
+          <ul class="dropdown-menu">  
+            <li><a href="/bigbang theory.html" class="nav-link">Big Bang Theory</a></li>  
+            <li><a href="/evolution of earth.html" class="nav-link">Evolution of Earth</a></li> 
+            <li><a href="./astro.D.html" class="nav-link">Astronomy Developments</a></li>   
+            
+          </ul>  
+        </li>  
+        <li><a href="/about.html" class="nav-link">About</a></li>  
+        <li><a href="/evolution of earth.html" class="nav-link">Observations</a></li>  
+        <li><a href="/contact.html" class="nav-link">Contact</a></li>  
+      </ul>  
+    </nav>  
+  </div>  
+  <div class="navbar-lights"></div>  
+</header> 
+
+
+<main class="comets-main">
+    <!-- Hero Section -->
+    <section class="comets-hero">
+        <div class="hero-content">
+            <h1 class="hero-title"> Comets</h1>
+            <p class="hero-subtitle">Cosmic Wanderers of the Solar System</p>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="comets-intro">
+        <div class="intro-container">
+            <h2 class="section-title">What Are Comets?</h2>
+            <p class="intro-text">
+                Comets are icy celestial bodies that orbit the Sun, often called "dirty snowballs" because they're made of frozen gases, rock, and dust. When a comet approaches the Sun, it heats up and releases gases and dust, forming a glowing head (coma) and a spectacular tail that can stretch millions of kilometers through space.
+            </p>
+        </div>
+    </section>
+
+    <!-- Famous Comets Grid -->
+    <section class="comets-grid-section">
+        <div class="comets-container">
+            <h2 class="section-title">Famous Comets</h2>
+            
+            <div class="comets-grid">
+                <!-- Comet 1: Halley's Comet -->
+                <div class="comet-card">
+                    <div class="comet-image">
+                        <img src="/Images/Cs1.jpg" alt="Halley's Comet">
+                        <div class="comet-glow"></div>
+                    </div>
+                    <div class="comet-content">
+                        
+                        <h3 class="comet-name">Halley's Comet</h3>
+                        <p class="comet-desc">The most famous periodic comet, visible from Earth every 75-76 years. Last seen in 1986, it will return in 2061.</p>
+                        <div class="comet-info">
+                            <div><span class="info-label">Orbital Period:</span> 75-76 years</div>
+                            <div><span class="info-label">Discovery:</span> Ancient times (recorded 240 BC)</div>
+                            <div><span class="info-label">Next Appearance:</span> 2061</div>
+                            <div><span class="info-label">Named After:</span> Edmond Halley</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comet 2: Hale-Bopp -->
+                <div class="comet-card">
+                    <div class="comet-image">
+                        <img src="https://images.unsplash.com/photo-1516339901601-2e1b62dc0c45?w=500&q=80" alt="Hale-Bopp">
+                        <div class="comet-glow"></div>
+                    </div>
+                    <div class="comet-content">
+                        
+                        <h3 class="comet-name">Hale-Bopp</h3>
+                        <p class="comet-desc">One of the brightest comets of the 20th century, visible to the naked eye for a record 18 months during 1996-1997.</p>
+                        <div class="comet-info">
+                            <div><span class="info-label">Orbital Period:</span> ~2,533 years</div>
+                            <div><span class="info-label">Discovery:</span> July 23, 1995</div>
+                            <div><span class="info-label">Visibility:</span> 18 months (record)</div>
+                            <div><span class="info-label">Size:</span> 40-80 km nucleus</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comet 3: NEOWISE -->
+                <div class="comet-card">
+                    <div class="comet-image">
+                        <img src="/Images/Cs2 (2).jpg" alt="NEOWISE">
+                        <div class="comet-glow"></div>
+                    </div>
+                    <div class="comet-content">
+                    
+                        <h3 class="comet-name">NEOWISE (C/2020 F3)</h3>
+                        <p class="comet-desc">A spectacular comet discovered in 2020 that provided amazing views during the COVID-19 pandemic summer.</p>
+                        <div class="comet-info">
+                            <div><span class="info-label">Orbital Period:</span> ~6,800 years</div>
+                            <div><span class="info-label">Discovery:</span> March 27, 2020</div>
+                            <div><span class="info-label">Visibility:</span> July 2020</div>
+                            <div><span class="info-label">Special:</span> Brightest comet since Hale-Bopp</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comet 4: Shoemaker-Levy 9 -->
+                <div class="comet-card">
+                    <div class="comet-image">
+                        <img src="https://images.unsplash.com/photo-1543722530-d2c3201371e7?w=500&q=80" alt="Shoemaker-Levy 9">
+                        <div class="comet-glow"></div>
+                    </div>
+                    <div class="comet-content">
+                       
+                        <h3 class="comet-name">Shoemaker-Levy 9</h3>
+                        <p class="comet-desc">Famous for breaking apart and colliding with Jupiter in 1994, providing unprecedented views of a cosmic impact.</p>
+                        <div class="comet-info">
+                            <div><span class="info-label">Discovery:</span> March 24, 1993</div>
+                            <div><span class="info-label">Impact:</span> July 16-22, 1994</div>
+                            <div><span class="info-label">Fragments:</span> 21 pieces</div>
+                            <div><span class="info-label">Historic:</span> First observed collision</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comet 5: Hyakutake -->
+                <div class="comet-card">
+                    <div class="comet-image">
+                        <img src="https://images.unsplash.com/photo-1504192010706-dd7f569ee2be?w=500&q=80" alt="Hyakutake">
+                        <div class="comet-glow"></div>
+                    </div>
+                    <div class="comet-content">
+                        
+                        <h3 class="comet-name">Hyakutake</h3>
+                        <p class="comet-desc">The Great Comet of 1996, known for its extremely long tail and close approach to Earth.</p>
+                        <div class="comet-info">
+                            <div><span class="info-label">Orbital Period:</span> ~70,000 years</div>
+                            <div><span class="info-label">Discovery:</span> January 31, 1996</div>
+                            <div><span class="info-label">Tail Length:</span> 570 million km</div>
+                            <div><span class="info-label">Close Approach:</span> 15 million km from Earth</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comet 6: Encke -->
+                <div class="comet-card">
+                    <div class="comet-image">
+                        <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=500&q=80" alt="Encke">
+                        <div class="comet-glow"></div>
+                    </div>
+                    <div class="comet-content">
+                        
+                        <h3 class="comet-name">Encke's Comet</h3>
+                        <p class="comet-desc">Has the shortest orbital period of any known comet, completing an orbit around the Sun every 3.3 years.</p>
+                        <div class="comet-info">
+                            <div><span class="info-label">Orbital Period:</span> 3.3 years (shortest)</div>
+                            <div><span class="info-label">Discovery:</span> 1786 (Pierre Méchain)</div>
+                            <div><span class="info-label">Meteor Shower:</span> Taurids</div>
+                            <div><span class="info-label">Size:</span> 4.8 km diameter</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+// ========== NAVBAR SCRIPT ==========
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.getElementById('navMenu');
+const closeMenu = document.getElementById('closeMenu');
+const dropdowns = document.querySelectorAll('.dropdown');
+
+hamburger.addEventListener('click', () => {
+  navMenu.classList.add('active');
+});
+
+closeMenu.addEventListener('click', () => {
+  navMenu.classList.remove('active');
+});
+
+document.addEventListener('click', (e) => {
+  if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+    navMenu.classList.remove('active');
+  }
+});
+
+if (window.innerWidth <= 768) {
+  dropdowns.forEach(dropdown => {
+    const toggle = dropdown.querySelector('.dropdown-toggle');
+    toggle.addEventListener('click', (e) => {
+      e.preventDefault();
+      dropdown.classList.toggle('active');
+    });
+  });
+}
+
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 768) {
+    navMenu.classList.remove('active');
+  }
+});
+</script>
+    
+
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Column 1: About -->
+        <div class="footer-column">
+            <h3>About Astronomy</h3>
+            <p>Explore the wonders of our solar system, planets, stars, and universe. Learn astronomy with interactive and beautiful visuals.</p>
+        </div>
+
+```
+        <!-- Column 2: Quick Links -->
+        <div class="footer-column">
+           <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Observations</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        
+
+         <!-- Column 2: Contact Us -->
+        <div class="footer-column contact-info">
+            <h3>Contact Info</h3>
+            <ul class="contact-list">
+               <li><i class="fa-solid fa-envelope"></i>
+                  <a href="mailto:support@astrospace.com">support@astronexus.com</a>
+               </li>
+               <li><i class="fa-solid fa-phone"></i>
+                  <a href="tel:+923214567890">+92 321 4567890</a>
+               </li>
+               <li><i class="fa-solid fa-map-marker-alt"></i>25 Stellar Nexus Avenue, Astroview City, SN 55029</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<footer>
+<div class="bottom-footer">
+    &copy; 2025 Astronomy. All Rights Reserved.
+     <span>Developed By Matrooba Manzoor</span>
+</div>
+
+
+</footer>
+    
